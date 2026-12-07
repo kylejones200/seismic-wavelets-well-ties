@@ -1,0 +1,17 @@
+demo:
+  name: seismic-wavelets-well-ties
+  title: Seismic Wavelets and Well Ties
+
+paths:
+  images: images
+
+run:
+  dpi: 140
+  dt: 0.002
+  n_samples: 500
+  n_spikes: 18
+  seed: 7
+  noise_sigma: 0.02
+  ormsby_freqs: [5, 80, 130, 160]
+  ormsby_duration: 0.256
+  wavelet_size: 65

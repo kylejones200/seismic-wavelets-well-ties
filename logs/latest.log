@@ -1,0 +1,17 @@
+# demo: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties
+# config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/config.yaml
+# cmd: /Volumes/gitty-up/transfer/ipynb_processed/.venv/bin/python /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/demo.py --config /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/config.yaml
+# started: 2026-12-07T21:32:33.249957+00:00
+========================================================================
+config: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/config.yaml
+synthetic: n=500, dt=0.002s, spikes=18
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/images/reflectivity_seismic.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/images/wavelets_compare.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/images/hero.png
+wrote /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/images/well_tie_qc.png
+well-tie corr=0.954
+
+Done.
+log: /Volumes/gitty-up/transfer/ipynb_processed/demos/geoscience/seismic-wavelets-well-ties/logs/latest.log
+
+----- exit 0 in 0.90s -----

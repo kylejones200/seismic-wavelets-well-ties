@@ -1,0 +1,15 @@
+[project]
+name = "seismic-wavelets-well-ties"
+version = "0.1.0"
+description = "Wavelet estimation and well-tie demo"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "matplotlib",
+  "scikit-learn",
+  "pyyaml",
+]
+
+[tool.uv]
+package = false
